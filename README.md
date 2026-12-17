@@ -71,4 +71,4 @@ zx-control-trafego-pago/
 
 ## Suporte
 
-Mentoria semanal ZX Control: https://zxlab.com.br/mission-control
+ZX Control: https://zxlab.com.br/mission-control
